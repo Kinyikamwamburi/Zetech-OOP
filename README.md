@@ -1,9 +1,9 @@
 # Online Library Management System
 This project is a Library Management System implemented in C++ using Object-Oriented Programming (OOP). It demonstrates the use of classes, encapsulation, modularity, and abstraction while providing essential library operations.
 The system models three main entities:
-* * Book → Holds book details and availability. * *
-* * User → Represents library members who borrow/return books.
-* * Library → Manages books and users, and coordinates borrowing/returning
+* Book → Holds book details and availability. 
+* User → Represents library members who borrow/return books.
+* Library → Manages books and users, and coordinates borrowing/returning
 
 The design emphasizes encapsulation (private data with controlled public methods), modularity (separate classes for distinct entities), and robustness (validations in borrowing/removing).
  
